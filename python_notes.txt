@@ -1,0 +1,7 @@
+1. Topic 1: Variables store data. Python is dynamically typed.
+2. Topic 2: Lists are ordered and mutable.
+3. Topic 3: Dictionaries store key-value pairs.
+4. Topic 4: Loops automate repetitive tasks.
+5. Topic 5: Exception handling prevents crashes.
+6. Topic 6: Modules keep code organized.
+7. Topic 7: APIs allow systems to communicate.
